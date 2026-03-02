@@ -37,7 +37,11 @@ cd project-folder
 - Git & GitHub
 - SSH
 - Linux Command Line
+---
 
+## 🏗 Architecture
+
+User → Browser → AWS EC2 (Amazon Linux) → Application
 
 ## 📷 Screenshot
 ![photo 1](https://github.com/user-attachments/assets/f03c9f3c-afb3-4ba6-94e3-5cfe0a1c90c4)
